@@ -137,30 +137,7 @@ main {
     text-decoration: underline;
 }
 
-/* RESPONSIVIDADE */
-
-@media (max-width: 600px) {
-
-    .cabecalho h1 {
-        font-size: 60px;
-    }
-
-    .menu {
-        gap: 12px;
-    }
-
-    .menu a {
-        padding: 12px 20px;
-    }
-
-    .card {
-        width: 100%;
-        padding: 25px;
-    }
-
-    .card h2 {
-        font-size: 23px;
-    }
-
+ul{
+    align: right;
 }
-```
+
