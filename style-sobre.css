@@ -93,7 +93,7 @@ body {
     line-height: 1.6;
 }
 
-/* FOTO CENTRAL */
+
 
 .foto img {
     width: 100px;
@@ -103,7 +103,11 @@ body {
 }
 
 
-/* RODAPÉ */
+img{
+    width: 400px;
+
+    height: 500px;
+}
 
 .rodape {
     text-align: center;
