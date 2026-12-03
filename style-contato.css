@@ -135,7 +135,6 @@ body {
 
 
 
-/* FORMULÁRIO */
 
 .formulario {
     flex: 1.5;
@@ -155,7 +154,7 @@ body {
     text-align: center;
 }
 
-/* CAMPOS */
+
 
 form {
     display: flex;
@@ -192,7 +191,7 @@ form textarea {
     resize: vertical;
 }
 
-/* BOTÃO */
+
 
 form button {
     padding: 13px;
@@ -213,7 +212,7 @@ form button {
 }
 
 
-/* RODAPÉ */
+
 
 .rodape {
     text-align: center;
